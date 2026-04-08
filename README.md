@@ -1,4 +1,4 @@
-# REST API con Node.js + Frontend con React.js
+# REST API con Vite.js + Express.js + React.js + MySQL
 
 Proyecto personal para practicar arquitectura **Full Stack** utilizando:
 
