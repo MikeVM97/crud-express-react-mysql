@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+table th {
+  background-color: orange;
+  font-weight: 800;
+}
+
+table td {
+  background-color: coral;
+  font-weight: 500;
+}
+
+table th, table td {
+  padding: 5px;
+  font-size: 1.5rem;
+}
+
+table.table-update th {
+  background-color: orange;
+}
+
+table.table-update td {
+  background-color: coral;
+}
+
+table.table-update th, table.table-update td {
+  padding: 0;
+  font-size: 1rem;
+}
+
+.title-db {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.grid-container {
+  /* border: 2px solid orange; */
+  padding: 40px 0;
+  display: grid;
+  grid-template-areas: 
+  "first second"
+  "third third"
+  "fourth fourth"
+  "fifth fifth";
+  place-items: center;
+  place-content: center;
+  row-gap: 40px;
+}
+
+.grid-area-1 {
+  grid-area: first;
+  font-size: 2rem;
+  /* border: 2px solid red; */
+}
+
+.grid-area-2 {
+  grid-area: second;
+  font-size: 1.5rem;
+  /* border: 2px solid red; */
+}
+
+.grid-area-3 {
+  grid-area: third;
+  font-size: 1.5rem;
+}
+
+.grid-area-4 {
+  grid-area: fourth;
+}
+
+.grid-area-5 {
+  grid-area: fifth;
+  font-size: 1.5rem;
+}
+
+.td-input-quantity input {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.td-input-check input {
+  width: 24px;
+  height: 24px;
+}
+
+.modal-table {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #ccc0b8;
+  border: 2px solid rgb(75, 0, 82);
+  padding: 3rem;
+}
+
+.tr-toggle-modal {
+  cursor: pointer;
+}
+
+.close-modal {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  padding: 4px 10px;
+}
+
+.insert-item-section .insert-item-section-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 2rem;
+  padding: 30px 0;
+}
+
+.insert-item-section-wrapper.hidden, .update-items-section-wrapper.hidden {
+  display: none;
+}
+
+.insert-item-section .add-items-button-wrapper {
+  width: 80%;
+  display: flex;
+  justify-content: center;
+}
+
+.add-items-button-wrapper button {
+  padding: 4px 8px;
+  font-size: 1.25rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 600;
+}
+
+.item-container {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  background-color: cornflowerblue;
+}
+
+.item-container-heading {
+  display: flex;
+  justify-content: center;
+  column-gap: 40px;
+  font-size: 1.75rem;
+  padding: 20px;
+}
+
+.item-container-heading button {
+  padding: 4px 8px;
+  font-size: 1.25rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 500;
+}
+
+.item-container-inputs {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+.item-container-inputs div {
+  display: flex;
+  font-size: 1.45rem;
+  padding: 10px 15px;
+}
+
+.item-container-inputs div label {
+  width: 25%;
+}
+
+.item-container-inputs div input {
+  width: 75%;
+  font-size: 1.35rem;
+  color: #fff;
+  background-color: #1a1717;
+}
+
+.modal-confirm-items {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 50px;
+  border: 2px solid red;
+  background-color: #121212;
+  color: #fff;
+  font-size: 1.5rem;
+  z-index: 1;
+}
+
+.modal-confirm-items div {
+  display: flex;
+  column-gap: 50px;
+}
+
+.modal-confirm-items div button {
+  font-size: 1.35rem;
+  padding: 5px 11px;
+}
+
+.blur-modal-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: aqua;
+}
+
+.blur-modal-container.hidden {
+  display: none;
+}
+
+.update-items-section {
+  display: block;
+}
+
+.update-items-section-wrapper {
+  display: flex;
+  flex-direction: column;
+  row-gap: 30px;
+  padding: 30px 15px;
+}
+
+.filter-by {
+  display: flex;
+  column-gap: 35px;
+  font-size: 1.25rem;
+}
+
+.filter-by select {
+  font-size: 1.25rem
+}
+
+.input-filter-by {
+  width: max-content;
+  font-size: 1.4rem;
+}
